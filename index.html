@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alura AI - Ejemplo</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; background: #f7f7f7; color: #333; }
+    header { margin-bottom: 1.5rem; }
+    .card { background: #fff; padding: 1rem 1.5rem; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+    button { background: #0066cc; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 6px; cursor: pointer; }
+    button:hover { background: #004f99; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ejemplo de página</h1>
+    <p>Esta es una página de muestra generada en <strong>index.html</strong>.</p>
+  </header>
+  <main class="card">
+    <p>Haz clic en el botón para mostrar un mensaje usando JavaScript.</p>
+    <button id="saludoBtn">Mostrar saludo</button>
+    <p id="mensaje" style="margin-top:1rem; color:#006600;"></p>
+  </main>
+  <script>
+    document.getElementById('saludoBtn').addEventListener('click', function() {
+      document.getElementById('mensaje').textContent = '¡Hola! Este es un ejemplo interactivo de HTML, CSS y JavaScript.';
+    });
+  </script>
+</body>
+</html>
